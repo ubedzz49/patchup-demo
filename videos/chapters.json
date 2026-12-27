@@ -3,70 +3,77 @@
   "id": "welcome",
   "num": "01",
   "title": "Welcome to Patch Up",
-  "seconds": 147,
+  "seconds": 172.36,
   "file": "01-welcome.mp4"
  },
  {
   "id": "register",
   "num": "02",
   "title": "Registering a family case",
-  "seconds": 152.16,
+  "seconds": 200.36,
   "file": "02-register.mp4"
  },
  {
   "id": "panel",
   "num": "03",
   "title": "The panel and the plan",
-  "seconds": 122.28,
+  "seconds": 120.24,
   "file": "03-panel.mp4"
  },
  {
-  "id": "sitting",
+  "id": "giving",
   "num": "04",
+  "title": "Someone else can pay",
+  "seconds": 100.92,
+  "file": "04-giving.mp4"
+ },
+ {
+  "id": "sitting",
+  "num": "05",
   "title": "A live sitting",
-  "seconds": 103.88,
-  "file": "04-sitting.mp4"
+  "seconds": 127.76,
+  "file": "05-sitting.mp4"
  },
  {
   "id": "notes",
-  "num": "05",
+  "num": "06",
   "title": "AI notes, the board and the understanding note",
-  "seconds": 88.48,
-  "file": "05-notes.mp4"
+  "seconds": 86.52,
+  "file": "06-notes.mp4"
  },
  {
   "id": "family",
-  "num": "06",
+  "num": "07",
   "title": "The whole family, without accounts",
-  "seconds": 78.96,
-  "file": "06-family.mp4"
+  "seconds": 79.2,
+  "file": "07-family.mp4"
  },
  {
   "id": "outcome",
-  "num": "07",
+  "num": "08",
   "title": "Closing, ratings and testimonials",
-  "seconds": 49.16,
-  "file": "07-outcome.mp4"
+  "seconds": 55.52,
+  "file": "08-outcome.mp4"
  },
  {
   "id": "safety",
-  "num": "08",
+  "num": "09",
   "title": "Safety and reports",
-  "seconds": 66.32,
-  "file": "08-safety.mp4"
+  "seconds": 67.32,
+  "file": "09-safety.mp4"
  },
  {
   "id": "experts",
-  "num": "09",
+  "num": "10",
   "title": "Verified experts",
-  "seconds": 88.12,
-  "file": "09-experts.mp4"
+  "seconds": 85.8,
+  "file": "10-experts.mp4"
  },
  {
   "id": "operations",
-  "num": "10",
+  "num": "11",
   "title": "Running Patch Up",
-  "seconds": 91.6,
-  "file": "10-operations.mp4"
+  "seconds": 89.76,
+  "file": "11-operations.mp4"
  }
 ]

@@ -113,8 +113,8 @@
   <div class="grid4">
     <div class="stat"><b>30 days</b><span>from first one-on-one to the Mending sitting</span></div>
     <div class="stat"><b>₹1–20</b><span>per minute, set by each expert</span></div>
-    <div class="stat"><b>3 · 11</b><span>languages: three for the website, eleven for sittings</span></div>
-    <div class="stat"><b>5 versions</b><span>built and tested end to end: 70 API tests, 7 UI journeys</span></div>
+    <div class="stat"><b>6</b><span>website languages, with experts listing the languages they hold sittings in</span></div>
+    <div class="stat"><b>8 versions</b><span>built and tested end to end: 81 API tests, 9 UI journeys</span></div>
   </div>
 </div></section>
 
@@ -149,14 +149,14 @@
   <p class="sub">One person registers the case and pays sitting by sitting. Everyone else joins from an SMS link.</p>
   <div class="flow">
     <div><b>Safety first</b><span>Five questions. Violence, abuse or threats mean helplines, never a sitting.</span></div>
-    <div><b>Choose a panel</b><span>A verified psychologist, and optionally a scholar of each person’s faith.</span></div>
-    <div><b>Heard alone</b><span>Each person sits with each expert for 15 minutes, privately.</span></div>
+    <div><b>Choose a panel</b><span>A verified psychologist, a scholar of their faith, or both. Profiles show who each expert mends cases with.</span></div>
+    <div><b>Heard alone</b><span>Each person gets 30 minutes with the panel, privately: 15 with each expert, or 30 with one.</span></div>
     <div><b>Three family sittings</b><span>Listening, Understanding, Mending: 60 minutes, 90 for four people.</span></div>
     <div><b>Written down</b><span>An understanding note everyone acknowledges, and small steps between sittings.</span></div>
   </div>
   <div class="grid3" style="margin-top:28px">
     <div class="card"><h3>Built for Indian families</h3><p>Group cases of up to four people, a trusted elder as an unpaid mediator, case names from first names (“Sana, Rashid, Ayesha &amp; Farhan: Mending What Matters”), never “Party A and B”.</p></div>
-    <div class="card"><h3>Reach without friction</h3><p>English, Hindi and Urdu (right to left) on the web, sittings in eleven languages, SMS and WhatsApp, an installable app, and “call me back” for families who would rather talk first.</p></div>
+    <div class="card"><h3>Reach without friction</h3><p>English, Hindi, Urdu (right to left), Tamil, Telugu and Malayalam on the web; the case runs in the registering person’s language. SMS and WhatsApp, an installable app, “call me back”, and relatives abroad can pay or gift sittings.</p></div>
     <div class="card"><h3>Scheduling that settles</h3><p>Experts keep weekly hours in India time; families see times when the whole panel is free. Reminders a day and an hour before, and sittings can move up to six hours ahead.</p></div>
   </div>
 </div></section>
@@ -172,6 +172,7 @@
     <tr><td>New experts</td><td>First three cases free for families, so new experts can build a record</td></tr>
     <tr><td>Someone never joins</td><td>90% back to the family, 8% to the experts for their time, 2% to Patch Up</td></tr>
     <tr><td>Conduct breach confirmed</td><td>Case closes with no refund; the transcript goes to every party by SMS</td></tr>
+    <tr><td>Someone else pays</td><td>A relative pays by link (any country) or gifts sittings; refunds always go back to whoever paid</td></tr>
     <tr><td>Day 30</td><td>Waiting only on silent experts: refund. Waiting on the family: the team follows up and decides</td></tr>
   </table></div>
   <div class="grid2" style="margin-top:24px">
@@ -222,20 +223,20 @@
   <div class="num">Technology</div>
   <h2>A real platform, not a prototype</h2>
   <p class="sub">Microservices with one database schema each, a Go gateway, self-hosted video, and a test suite that drives real browsers through real sittings.</p>
-<div class="arch">  Browser / installable app (Next.js 16, React 19)  ── English · Hindi · Urdu (RTL)
+<div class="arch">  Browser / installable app (Next.js 16, React 19)  ── EN · हि · اردو · த · తె · മ
         │
       Caddy ──► Go gateway (JWT, rate limits, revocation list)
         │
         ├── identity   OTP sign-in, experts, verification calls, ratings
         ├── case       cases, plans, scheduling, panel tools, reports, day-30 rules, analytics
-        ├── payment    sandbox checkout, ledger, settlement, refunds, payouts
+        ├── payment    sandbox checkout, ledger, refunds, payouts, pay links, gifts
         ├── meeting    LiveKit rooms, per-speaker recording, AI transcripts and summaries
         └── notify     SMS + WhatsApp outbox, in-app notifications
         │
    Postgres (schema per service) · Redis · S3-compatible storage · LiveKit + Egress
    Cloudflare Workers AI (Whisper, gpt-oss) with local whisper-server and Ollama fallback</div>
   <div class="grid3" style="margin-top:24px">
-    <div class="card"><h3>Tested end to end</h3><p>70 API tests and 7 browser journeys, including a real recorded sitting turned into an AI transcript.</p></div>
+    <div class="card"><h3>Tested end to end</h3><p>81 API tests and 9 browser journeys, including a real recorded sitting turned into an AI transcript.</p></div>
     <div class="card"><h3>Money as a ledger</h3><p>Every rupee is one ledger row; balances are sums. Amounts are integer paise.</p></div>
     <div class="card"><h3>Ready to swap providers</h3><p>Payments, SMS, WhatsApp and AI sit behind interfaces, so Razorpay Route, DLT SMS and WhatsApp Business plug in without rewrites.</p></div>
   </div>
@@ -250,7 +251,10 @@
       <li>v2 Trust: ratings, reports both ways, recordings and retention, bans</li>
       <li>v3 Panel tools: notes, board, understanding note, testimonials, mediator, reminders</li>
       <li>v4 Reach: Urdu, installable app, help pages, call requests, WhatsApp</li>
-      <li>v5 Scale: group cases, AI notes, eleven languages, expert hours, analytics</li>
+      <li>v5 Scale: group cases, AI notes, expert hours, analytics</li>
+      <li>v6 Six site languages, flexible panels, “resolved together”</li>
+      <li>v7 Someone else can pay: pay links, paying ahead, gift sittings</li>
+      <li>v8 A calmer, livelier interface: motion, kintsugi gold, scripture in its own script</li>
     </ul>
   </div>
   <div>
@@ -273,13 +277,14 @@
 
 <script>
   const CH = {
-    welcome: ['The homepage and every section on it', 'Call me back, in your own language', 'FAQ, Hindi and Urdu (right to left)', 'A help page for each kind of dispute'],
-    register: ['OTP sign-in and a short onboarding', 'Five safety questions', 'Four siblings, each in their own language', 'A trusted uncle as mediator', 'Expert profiles, ratings and testimonials', 'Plain terms and a cost estimate'],
+    welcome: ['The homepage and every section on it', 'Words that mend, from every tradition', 'Call me back, in your own language', 'Six languages, Urdu right to left', 'A help page for each kind of dispute'],
+    register: ['OTP sign-in and a short onboarding', 'Five safety questions', 'Four siblings, no language forms', 'A trusted uncle as mediator', 'A flexible panel: psychologist, scholar or both',  'Each expert’s record in your kind of case', '“Mended 6 of 7 together” and Resolved together', 'Plain terms and a cost estimate'],
     panel: ['Experts accept from their dashboard', 'Weekly hours in India time', 'The plan: one-on-ones, preps, family sittings', 'Suggested times when the panel is free', 'Paying per sitting, held until it happens', 'SMS to every sibling'],
+    giving: ['A pay link for a cousin in Dubai', 'He sees sittings and amounts only', 'Paying ahead covers each booking', '“Paid by Imran” on the case', 'Gift sittings and the gift card'],
     sitting: ['A recorded video sitting in the browser', 'Sana and Maulana Arif, with subtitles', 'One audio file per speaker', 'Unused minutes refunded'],
     notes: ['AI transcript and neutral summary', 'A private panel note started from it', 'Agreed points and small steps', 'The understanding note, acknowledged'],
-    family: ['Everything by SMS, no account', 'Hindi on his own page', 'Acknowledging and ticking a small step', 'WhatsApp copies', 'The mediator’s page', 'Moving a paid sitting'],
-    outcome: ['Only the registering person closes', 'A rating card per expert', 'Testimonials on the homepage', 'Records count cases, not minutes'],
+    family: ['Everything by SMS, no account', 'His own page in his language', 'Acknowledging and ticking a small step', 'WhatsApp copies', 'The mediator’s page', 'Moving a paid sitting'],
+    outcome: ['Only the registering person closes', 'Unused credit back to Imran', 'A rating card per expert', 'Testimonials on the homepage', 'Records count cases, not minutes'],
     safety: ['Cases we never take, with helplines', 'Reports from low ratings', 'Evidence: chat, sittings, recordings', 'Conduct closures and transcripts'],
     experts: ['A new psychologist joins', 'Languages, disputes and her own rate', 'First three cases free', 'Admin books a 5-minute video call', 'Approval after the call'],
     operations: ['Day-30 follow-ups', 'Call request queue', 'Money: collected, refunded, earned, paid out', 'Analytics: funnel, drop-off, dispute types, languages'],
