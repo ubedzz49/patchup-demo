@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch Up: Product Demo and Overview</title>
+<meta name="description" content="Patch Up helps Indian families resolve disputes through guided video sittings with a psychologist and, if they wish, a scholar of their faith. Product demo with narrated videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1917; --muted: #57534e; --line: #e7e5e4; --soft: #fbf7f2; --cream: #fff8f1;
+    --clay: #c2410c; --clay2: #9a3412; --deep: #1c1917; --deep2: #431407; --gold: #d97706; --ok: #15803d;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font: 16px/1.65 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; }
+  h1, h2, h3, .serif { font-family: Fraunces, Georgia, "Times New Roman", serif; font-weight: 600; }
+  a { color: var(--clay); }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(28,25,23,.95); backdrop-filter: blur(6px); }
+  nav .wrap { display: flex; align-items: center; gap: 24px; height: 58px; }
+  nav .brand { color: #fff; font: 600 20px Fraunces, Georgia, serif; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 10px; }
+  nav .brand span { color: #fdba74; }
+  nav a.l { color: #d6d3d1; text-decoration: none; font-size: 14px; }
+  nav a.l:hover { color: #fff; }
+  header.hero { background: radial-gradient(1200px 500px at 85% -10%, #9a3412 0%, transparent 60%), linear-gradient(135deg, var(--deep) 0%, var(--deep2) 70%); color: #fff; padding: 72px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 600; color: #fdba74; }
+  h1 { font-size: 48px; line-height: 1.08; margin: 12px 0 18px; letter-spacing: -.5px; }
+  .hero p.lead { font-size: 18px; color: #f5e9df; margin: 0 0 26px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 5px 12px; font-size: 13px; color: #fde7d6; }
+  .player { background: #000; border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .player video { display: block; width: 100%; aspect-ratio: 16/10; background: #000; }
+  .cap { font-size: 13px; color: #e7d3c4; margin-top: 10px; }
+  section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+  section.alt { background: var(--soft); }
+  h2 { font-size: 34px; margin: 6px 0 14px; letter-spacing: -.3px; line-height: 1.15; }
+  h3 { font-size: 20px; margin: 0 0 8px; }
+  .sub { color: var(--muted); font-size: 17px; max-width: 780px; margin: 0 0 36px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .num { font-size: 12px; font-weight: 700; color: var(--clay); letter-spacing: 1.5px; text-transform: uppercase; }
+  .stat b { display: block; font: 600 32px Fraunces, Georgia, serif; color: var(--clay2); letter-spacing: -.5px; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  .chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .chap { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #fff; }
+  .chap video { display: block; width: 100%; aspect-ratio: 16/10; background: var(--deep); }
+  .chap .meta { padding: 18px 20px 20px; }
+  .chap .meta .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .chap .dur { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .chap ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+  .chap ul li { margin: 3px 0; }
+  .tablewrap { overflow-x: auto; border-radius: 14px; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; background: #fff; border: 1px solid var(--line); }
+  th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--deep); color: #fff; font-weight: 600; font-size: 14px; }
+  tr:last-child td { border-bottom: 0; }
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); counter-reset: s; }
+  .flow div { position: relative; padding: 18px 16px; background: #fff; border: 1px solid var(--line); margin-right: -1px; }
+  .flow div:first-child { border-radius: 14px 0 0 14px; }
+  .flow div:last-child { border-radius: 0 14px 14px 0; }
+  .flow div b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .flow div span { color: var(--muted); font-size: 13.5px; }
+  .flow div::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--clay); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .check { list-style: none; padding: 0; margin: 0; }
+  .check li { padding: 7px 0 7px 28px; position: relative; font-size: 15px; border-bottom: 1px dashed var(--line); }
+  .check li:last-child { border-bottom: 0; }
+  .check li::before { content: "✓"; position: absolute; left: 4px; color: var(--ok); font-weight: 800; }
+  .todo li::before { content: "→"; color: var(--clay); }
+  .arch { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--deep); color: #f5e9df; border-radius: 14px; padding: 24px; overflow-x: auto; white-space: pre; }
+  .note { background: var(--cream); border: 1px solid #fed7aa; border-radius: 14px; padding: 18px 22px; color: #7c2d12; font-size: 15px; }
+  .quote { font: 500 22px/1.45 Fraunces, Georgia, serif; color: var(--clay2); margin: 0; }
+  footer { background: var(--deep); color: #a8a29e; padding: 36px 0; font-size: 14px; }
+  footer b { color: #fff; }
+  @media (max-width: 900px) {
+    h1 { font-size: 36px; }
+    .hero-grid, .grid2, .chapters { grid-template-columns: 1fr; }
+    .grid3, .grid4 { grid-template-columns: 1fr 1fr; }
+    .flow { grid-template-columns: 1fr; }
+    .flow div { border-radius: 0 !important; margin-right: 0; margin-bottom: -1px; }
+    nav a.l { display: none; }
+  }
+  @media (max-width: 560px) { .wrap { padding: 0 16px; } .grid3, .grid4 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fdba74" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.6h2c.7-1.5 2.2-2.6 4.3-2.6 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/><path d="M9 11h6M12 8v6" stroke="#1c1917" stroke-width="1.8" stroke-linecap="round"/></svg>Patch <span>Up</span></a>
+  <a class="l" href="#demo">Demo</a><a class="l" href="#problem">Problem</a><a class="l" href="#model">Business model</a><a class="l" href="#trust">Trust</a><a class="l" href="#ai">AI</a><a class="l" href="#tech">Technology</a><a class="l" href="#status">Status</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Product demo · December 2026</div>
+    <h1>Patch Up. Talk today, so you don’t regret tomorrow.</h1>
+    <p class="lead">Guided video sittings that help Indian families resolve disputes before silence sets in: a verified psychologist on every panel, a scholar of the family’s own faith if they wish, and thirty days to mend what matters.</p>
+    <div class="pill-row">
+      <span class="pill">Up to 4 people per case</span><span class="pill">Psychologist + scholar</span><span class="pill">11 sitting languages</span><span class="pill">SMS links, no app needed</span><span class="pill">AI notes for the panel</span><span class="pill">20% take rate</span>
+    </div>
+  </div>
+  <div>
+    <div class="player"><video controls preload="metadata" poster="posters/04-sitting.jpg" src="videos/00-full-walkthrough.mp4"></video></div>
+    <div class="cap">Full narrated walkthrough, <span id="full-dur">about 16 minutes</span>. Recorded on the working product with invented families. Chapters below.</div>
+  </div>
+</div></header>
+
+<section id="glance"><div class="wrap">
+  <div class="grid4">
+    <div class="stat"><b>30 days</b><span>from first one-on-one to the Mending sitting</span></div>
+    <div class="stat"><b>₹1–20</b><span>per minute, set by each expert</span></div>
+    <div class="stat"><b>3 · 11</b><span>languages: three for the website, eleven for sittings</span></div>
+    <div class="stat"><b>5 versions</b><span>built and tested end to end: 70 API tests, 7 UI journeys</span></div>
+  </div>
+</div></section>
+
+<section id="demo" class="alt"><div class="wrap">
+  <div class="num">The demo</div>
+  <h2>Every feature, on the working product</h2>
+  <p class="sub">Ten narrated chapters follow one family, the Qureshi siblings, from the first visit to the website to the day they close their case, then step behind the scenes with the experts and the Patch Up team.</p>
+  <div class="chapters" id="chapters"></div>
+</div></section>
+
+<section id="problem"><div class="wrap grid2">
+  <div>
+    <div class="num">The problem</div>
+    <h2>Families don’t break in one day. They go quiet.</h2>
+    <p class="sub" style="margin-bottom:18px">A father’s house, a family shop, a marriage choice, a loan between brothers. In India these disputes are common and deeply personal, and they often end in years of silence.</p>
+    <ul class="check todo">
+      <li>Courts are slow, costly and adversarial: someone has to lose.</li>
+      <li>Counselling rarely speaks to faith, duty and joint-family life.</li>
+      <li>Elders and religious leaders are trusted but untrained, and rarely neutral.</li>
+      <li>Relatives live in different cities, speak different languages, and don’t install apps.</li>
+    </ul>
+  </div>
+  <div class="card" style="align-self:center">
+    <p class="quote">“I didn’t believe a video call could fix ten years of silence. It started to.”</p>
+    <p style="margin-top:12px">The kind of words families leave on Patch Up (demo testimonial).</p>
+  </div>
+</div></section>
+
+<section id="product" class="alt"><div class="wrap">
+  <div class="num">How it works</div>
+  <h2>A calm structure for a hard conversation</h2>
+  <p class="sub">One person registers the case and pays sitting by sitting. Everyone else joins from an SMS link.</p>
+  <div class="flow">
+    <div><b>Safety first</b><span>Five questions. Violence, abuse or threats mean helplines, never a sitting.</span></div>
+    <div><b>Choose a panel</b><span>A verified psychologist, and optionally a scholar of each person’s faith.</span></div>
+    <div><b>Heard alone</b><span>Each person sits with each expert for 15 minutes, privately.</span></div>
+    <div><b>Three family sittings</b><span>Listening, Understanding, Mending: 60 minutes, 90 for four people.</span></div>
+    <div><b>Written down</b><span>An understanding note everyone acknowledges, and small steps between sittings.</span></div>
+  </div>
+  <div class="grid3" style="margin-top:28px">
+    <div class="card"><h3>Built for Indian families</h3><p>Group cases of up to four people, a trusted elder as an unpaid mediator, case names from first names (“Sana, Rashid, Ayesha &amp; Farhan: Mending What Matters”), never “Party A and B”.</p></div>
+    <div class="card"><h3>Reach without friction</h3><p>English, Hindi and Urdu (right to left) on the web, sittings in eleven languages, SMS and WhatsApp, an installable app, and “call me back” for families who would rather talk first.</p></div>
+    <div class="card"><h3>Scheduling that settles</h3><p>Experts keep weekly hours in India time; families see times when the whole panel is free. Reminders a day and an hour before, and sittings can move up to six hours ahead.</p></div>
+  </div>
+</div></section>
+
+<section id="model"><div class="wrap">
+  <div class="num">Business model</div>
+  <h2>Experts set the price. Patch Up takes 20%.</h2>
+  <p class="sub">Families pay per sitting before it starts; the money is held and settled on the minutes actually used. Unused minutes go back automatically.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Rule</th><th>How it works</th></tr>
+    <tr><td>Expert rate</td><td>₹1 to ₹20 per minute, chosen by each expert, frozen for an open case</td></tr>
+    <tr><td>Platform fee</td><td>20% of what experts earn; panel prep time is never billed</td></tr>
+    <tr><td>New experts</td><td>First three cases free for families, so new experts can build a record</td></tr>
+    <tr><td>Someone never joins</td><td>90% back to the family, 8% to the experts for their time, 2% to Patch Up</td></tr>
+    <tr><td>Conduct breach confirmed</td><td>Case closes with no refund; the transcript goes to every party by SMS</td></tr>
+    <tr><td>Day 30</td><td>Waiting only on silent experts: refund. Waiting on the family: the team follows up and decides</td></tr>
+  </table></div>
+  <div class="grid2" style="margin-top:24px">
+    <div class="card"><div class="num">Example · two people</div><h3>₹4,050 per case, ₹810 to Patch Up</h3><p>A psychologist at ₹10/min and a scholar at ₹5/min, every minute used: one-on-ones ₹450, three family sittings ₹2,700, check-ins ₹900.</p></div>
+    <div class="card"><div class="num">Example · four people</div><h3>₹6,750 per case, ₹1,350 to Patch Up</h3><p>Same panel: one-on-ones ₹900, three 90-minute family sittings ₹4,050, check-ins ₹1,800.</p></div>
+  </div>
+</div></section>
+
+<section id="trust" class="alt"><div class="wrap grid2">
+  <div>
+    <div class="num">Trust and safety</div>
+    <h2>Careful by design</h2>
+    <ul class="check">
+      <li>Domestic violence, abuse, threats, dowry, self-harm and court matters are screened out, with helplines</li>
+      <li>Every expert is verified: documents, then a 5-minute video call before approval</li>
+      <li>Every sitting is recorded per speaker; families choose whether recordings are shared with them</li>
+      <li>Recordings are deleted 3 days after the last sitting, unless a report is open</li>
+      <li>Ratings per expert; two stars or fewer opens a report automatically</li>
+      <li>Experts can stop a live sitting and report conduct; the team reviews chat, sittings and recordings</li>
+      <li>Clear terms: a guided conversation, not mediation under the Mediation Act, not legal advice</li>
+    </ul>
+  </div>
+  <div class="card" style="align-self:center">
+    <h3>Records count cases, never minutes</h3>
+    <p>An expert’s public record is how many family cases they helped resolve, not how long they talked. It rewards mending, not billing.</p>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap grid2">
+  <div>
+    <div class="num">AI, used carefully</div>
+    <h2>Notes for the panel, not judgments about the family</h2>
+    <p class="sub" style="margin-bottom:18px">After a recorded sitting, each speaker’s audio is transcribed separately, so every line knows who said it. A neutral summary follows four headings: what was said, feelings underneath, common ground, open questions.</p>
+    <ul class="check">
+      <li>Only the psychologist and scholar see it; it never reaches the family</li>
+      <li>Experts start their own note from it and check it against what they heard</li>
+      <li>Deleted with the recordings</li>
+      <li>Speech-to-text and summaries on Cloudflare Workers AI, with a self-hosted fallback</li>
+    </ul>
+  </div>
+  <div class="card" style="align-self:center">
+    <div class="num">From the demo sitting</div>
+    <p style="margin-top:8px;font-size:14px;line-height:1.7"><b>What was said</b><br>Sana explained that after her father’s death she alone managed her mother’s care and felt scared…<br><br><b>Common ground</b><br>Both agree that silence is not the end of a bond…<br><br><b>Open questions for the next sitting</b><br>How will Sana convey her feelings to Rashid about the house?</p>
+  </div>
+</div></section>
+
+<section id="tech" class="alt"><div class="wrap">
+  <div class="num">Technology</div>
+  <h2>A real platform, not a prototype</h2>
+  <p class="sub">Microservices with one database schema each, a Go gateway, self-hosted video, and a test suite that drives real browsers through real sittings.</p>
+<div class="arch">  Browser / installable app (Next.js 16, React 19)  ── English · Hindi · Urdu (RTL)
+        │
+      Caddy ──► Go gateway (JWT, rate limits, revocation list)
+        │
+        ├── identity   OTP sign-in, experts, verification calls, ratings
+        ├── case       cases, plans, scheduling, panel tools, reports, day-30 rules, analytics
+        ├── payment    sandbox checkout, ledger, settlement, refunds, payouts
+        ├── meeting    LiveKit rooms, per-speaker recording, AI transcripts and summaries
+        └── notify     SMS + WhatsApp outbox, in-app notifications
+        │
+   Postgres (schema per service) · Redis · S3-compatible storage · LiveKit + Egress
+   Cloudflare Workers AI (Whisper, gpt-oss) with local whisper-server and Ollama fallback</div>
+  <div class="grid3" style="margin-top:24px">
+    <div class="card"><h3>Tested end to end</h3><p>70 API tests and 7 browser journeys, including a real recorded sitting turned into an AI transcript.</p></div>
+    <div class="card"><h3>Money as a ledger</h3><p>Every rupee is one ledger row; balances are sums. Amounts are integer paise.</p></div>
+    <div class="card"><h3>Ready to swap providers</h3><p>Payments, SMS, WhatsApp and AI sit behind interfaces, so Razorpay Route, DLT SMS and WhatsApp Business plug in without rewrites.</p></div>
+  </div>
+</div></section>
+
+<section id="status"><div class="wrap grid2">
+  <div>
+    <div class="num">Status</div>
+    <h2>Built</h2>
+    <ul class="check">
+      <li>v1 Foundations: cases, panels, plans, scheduling, payments, live sittings</li>
+      <li>v2 Trust: ratings, reports both ways, recordings and retention, bans</li>
+      <li>v3 Panel tools: notes, board, understanding note, testimonials, mediator, reminders</li>
+      <li>v4 Reach: Urdu, installable app, help pages, call requests, WhatsApp</li>
+      <li>v5 Scale: group cases, AI notes, eleven languages, expert hours, analytics</li>
+    </ul>
+  </div>
+  <div>
+    <div class="num">Before launch</div>
+    <h2>Next</h2>
+    <ul class="check todo">
+      <li>Real payments with escrow (Razorpay Route or Cashfree)</li>
+      <li>DLT-registered SMS templates and WhatsApp Business</li>
+      <li>Data processing agreement for AI notes, and an in-app consent line</li>
+      <li>Cloud deployment with network policies</li>
+      <li>Website copy in more Indian languages</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Patch Up</b> · Talk today, so you don’t regret tomorrow.<br>
+  Every family, name and story in this demo is invented. Patch Up offers guided conversations; it is not legal mediation or legal advice.
+</div></footer>
+
+<script>
+  const CH = {
+    welcome: ['The homepage and every section on it', 'Call me back, in your own language', 'FAQ, Hindi and Urdu (right to left)', 'A help page for each kind of dispute'],
+    register: ['OTP sign-in and a short onboarding', 'Five safety questions', 'Four siblings, each in their own language', 'A trusted uncle as mediator', 'Expert profiles, ratings and testimonials', 'Plain terms and a cost estimate'],
+    panel: ['Experts accept from their dashboard', 'Weekly hours in India time', 'The plan: one-on-ones, preps, family sittings', 'Suggested times when the panel is free', 'Paying per sitting, held until it happens', 'SMS to every sibling'],
+    sitting: ['A recorded video sitting in the browser', 'Sana and Maulana Arif, with subtitles', 'One audio file per speaker', 'Unused minutes refunded'],
+    notes: ['AI transcript and neutral summary', 'A private panel note started from it', 'Agreed points and small steps', 'The understanding note, acknowledged'],
+    family: ['Everything by SMS, no account', 'Hindi on his own page', 'Acknowledging and ticking a small step', 'WhatsApp copies', 'The mediator’s page', 'Moving a paid sitting'],
+    outcome: ['Only the registering person closes', 'A rating card per expert', 'Testimonials on the homepage', 'Records count cases, not minutes'],
+    safety: ['Cases we never take, with helplines', 'Reports from low ratings', 'Evidence: chat, sittings, recordings', 'Conduct closures and transcripts'],
+    experts: ['A new psychologist joins', 'Languages, disputes and her own rate', 'First three cases free', 'Admin books a 5-minute video call', 'Approval after the call'],
+    operations: ['Day-30 follow-ups', 'Call request queue', 'Money: collected, refunded, earned, paid out', 'Analytics: funnel, drop-off, dispute types, languages'],
+  };
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  fetch('videos/chapters.json').then((r) => r.json()).then((list) => {
+    const box = document.getElementById('chapters');
+    let total = 0;
+    for (const c of list) {
+      total += c.seconds;
+      const el = document.createElement('div');
+      el.className = 'chap';
+      el.innerHTML = `<video controls preload="none" poster="posters/${c.num}-${c.id}.jpg" src="videos/${c.file}"></video>
+        <div class="meta"><div class="top"><div><div class="num">Chapter ${c.num}</div><h3>${c.title}</h3></div><span class="dur">${fmt(c.seconds)}</span></div>
+        <ul>${(CH[c.id] || []).map((x) => `<li>${x}</li>`).join('')}</ul></div>`;
+      box.appendChild(el);
+    }
+    document.getElementById('full-dur').textContent = `${Math.round(total / 60)} minutes`;
+  }).catch(() => {});
+</script>
+</body>
+</html>
